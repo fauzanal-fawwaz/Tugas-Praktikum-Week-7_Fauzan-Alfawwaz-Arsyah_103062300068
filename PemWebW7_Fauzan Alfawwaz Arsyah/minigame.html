@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Game Tebak Angka</title>
+  <link rel="stylesheet" href="MGstyle.css" />
+</head>
+<body>
+  <header>
+    <h1>🎮 Tebak Angka!</h1>
+    <p>Coba tebak angka rahasia antara 1 sampai 10</p>
+  </header>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="minigame.html">Main</a></li>
+      <li><a href="MGTentang.html">Tentang</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="game-container">
+        <p id="feedback"></p>
+        <img id="meme" alt="Meme" style="display: none; max-width: 300px; margin-top: 20px; border-radius: 10px;" />
+      <form id="tebakForm">
+        <input
+          type="number"
+          id="tebakan"
+          min="1"
+          max="10"
+          placeholder="Masukkan angka (1–10)"
+          required
+        />
+        <button type="submit">Cek Tebakan</button>
+      </form>
+      <p id="feedback"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Tugas Praktikum Pemrograman Web - Fauzan </p>
+  </footer>
+
+  <script src="MGScript.js"></script>
+</body>
+</html>
